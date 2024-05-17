@@ -8,11 +8,6 @@
 TechVanguard es una plataforma de ecommerce centrada en la compra y venta de videojuegos. Su objetivo es democratizar el acceso al mercado de videojuegos y fomentar la interacción entre los usuarios, ofreciendo transacciones seguras y promoviendo la economía circular del sector.
 Ademas este proyecto es una aplicación de Marketplace desarrollada utilizando Django como framework principal, y Bootstrap como framework de CSS para la parte visual. La aplicación permite a los usuarios explorar y comprar productos, gestionar pedidos y realizar pagos de forma segura a través de Stripe.
 
-**Desarrollado por:**
-- [@Juan José Villada Calle](https://www.github.com/jvillada1)
-- [@Santiago Gallego Quintero](https://github.com/sgalle16)
-- [@Daniel Vélez Duque](https://www.github.com/vlz0)
-
 ### Arquitectura del Proyecto
 El diagrama representa la arquitectura de la aplicación web de Marketplace desarrollada con Django, siguiendo el patrón Modelo-Vista-Template (MVT) e ilustra cómo se organizan y se comunican los diversos componentes del sistema.
 
