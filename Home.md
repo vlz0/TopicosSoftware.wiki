@@ -1,4 +1,8 @@
-# Proyecto TechVanguard - MarketPlace TEIS
+# Proyecto TechVanguard - Marketplace TEIS
+
+<p align="center">
+  <img src="https://github.com/vlz0/TopicosSoftware/assets/14111169/0767a609-88ab-435f-a13b-07bcb19cc18c" alt="TechVanguard Logo">
+</p>
 
 ### Introducción
 TechVanguard es una plataforma de ecommerce centrada en la compra y venta de videojuegos. Su objetivo es democratizar el acceso al mercado de videojuegos y fomentar la interacción entre los usuarios, ofreciendo transacciones seguras y promoviendo la economía circular del sector.
@@ -12,9 +16,9 @@ Ademas este proyecto es una aplicación de Marketplace desarrollada utilizando D
 ### Arquitectura del Proyecto
 El diagrama representa la arquitectura de la aplicación web de Marketplace desarrollada con Django, siguiendo el patrón Modelo-Vista-Template (MVT) e ilustra cómo se organizan y se comunican los diversos componentes del sistema.
 
-![MVT_marketplace](https://github.com/vlz0/TopicosSoftware/assets/14111169/48ad4261-409c-4011-9611-c63c16de06aa)
-
-
+<p align="center">
+  <img src="https://github.com/vlz0/TopicosSoftware/assets/14111169/48ad4261-409c-4011-9611-c63c16de06aa" alt="Marketplace Architecture">
+</p>
 
 #### Componentes Principales
 - **Capa de Presentación (Cliente)**:
@@ -56,6 +60,9 @@ Se utiliza para definir y ejecutar aplicaciones multi-contenedor. El archivo `do
 ### Base de Datos
 
 MySQL es utilizado en lugar de SQLite para proporcionar un rendimiento superior en entornos de producción. La estructura de la base de datos se define mediante modelos de Django, que facilitan la migración y la gestión de la base de datos.
+
+### API Interna para Productos
+La aplicación cuenta con una API interna que permite la gestión de productos. Esta API facilita la integración y la automatización de las operaciones relacionadas con los productos en la plataforma.
 
 ### Integración de Stripe
 Stripe se ha integrado para el manejo seguro de pagos, utilizando webhooks para recibir notificaciones sobre eventos de pago y confirmaciones, asegurando así una transacción segura y fluida.
